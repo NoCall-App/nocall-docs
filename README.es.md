@@ -1,4 +1,4 @@
-<p align="center"><a href="https://nocall.io"><img src="https://nocall.io/branding/nocall-n-64.png" alt="NoCall logo" width="64" height="64"></a></p>
+<p align="center"><a href="https://nocall.io"><img src="https://github.com/NoCall-App.png?size=160" alt="NoCall logo" width="80" height="80"></a></p>
 
 # Documentación de NoCall: quién me llama, comprobador de spam telefónico y API
 
